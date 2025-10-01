@@ -1,0 +1,14 @@
+join-message-on: "true"
+join-message:
+  1: "&7&m|                                                  |"
+  2: ""
+  3: "&7&l» &7Wilkommen &3%player%!"
+  4: ""
+  5: "&c&lCoins » "
+  6: ""
+  7: "&a&lRang » "
+  8: ""
+  9: "&7&m|                                                  |"
+join-servermessage-on: "true"
+join-server-message:
+  1: "&7&l[&a&l+&7&l] %player%"

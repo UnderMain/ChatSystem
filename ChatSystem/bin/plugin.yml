@@ -1,0 +1,4 @@
+name: Chat-System
+version: 1.21
+main: de.undermain.chat.main.Main
+commands:
